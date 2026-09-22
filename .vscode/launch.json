@@ -1,0 +1,39 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+        "name": "(gdb) Pipe Launch",
+        "type": "cppdbg",
+        "request": "launch",
+        "program": "/usr/local/src/disputed_areas_generator/bin/disputed_areas_generatord",
+        "cwd": "/usr/local/src/disputed_areas_generator",
+        "args": ["--c", "/usr/local/src/disputed_areas_generator/config/epg_parameters.ini", "--s", "sami_20260908", "de", "nl"],
+        "stopAtEntry": true,
+        "environment": [
+            { "name": "config", "value": "Debug" }
+        ],
+        "externalConsole": true,
+        "sourceFileMap": {
+            "/usr/local/src/disputed_areas_generator/src":"${workspaceRoot}/src",
+            "/usr/local/src/libepg/src":"${workspaceRoot}/../libepg/src",
+            "/usr/local/src/sd-socle/src":"${workspaceRoot}/../sd-socle/src",
+            "/usr/local/src/disputed_areas_generator/include":"${workspaceRoot}/include",
+            "/usr/local/src/libepg/include":"${workspaceRoot}/../libepg/include",
+            "/usr/local/src/sd-socle/include":"${workspaceRoot}/../sd-socle/include"
+        },
+        "pipeTransport": {
+            "debuggerPath": "/usr/bin/gdb",
+            "pipeProgram": "docker",
+            "pipeArgs": ["exec", "-i", "disputed_areas_generator_dev_container", "sh", "-c"],
+            "pipeCwd": "${workspaceRoot}"
+        },
+        "MIMode": "gdb",
+        "setupCommands": [
+            {
+                "description": "Enable pretty-printing for gdb",
+                "text": "-enable-pretty-printing",
+                "ignoreFailures": true
+            }
+        ]
+    }, ]
+}
