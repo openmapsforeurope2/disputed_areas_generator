@@ -16,10 +16,10 @@
         "sourceFileMap": {
             "/usr/local/src/disputed_areas_generator/src":"${workspaceRoot}/src",
             "/usr/local/src/libepg/src":"${workspaceRoot}/../libepg/src",
-            "/usr/local/src/sd-socle/src":"${workspaceRoot}/../sd-socle/src",
+            "/usr/local/src/socle/src":"${workspaceRoot}/../socle/src",
             "/usr/local/src/disputed_areas_generator/include":"${workspaceRoot}/include",
             "/usr/local/src/libepg/include":"${workspaceRoot}/../libepg/include",
-            "/usr/local/src/sd-socle/include":"${workspaceRoot}/../sd-socle/include"
+            "/usr/local/src/socle/include":"${workspaceRoot}/../socle/include"
         },
         "pipeTransport": {
             "debuggerPath": "/usr/bin/gdb",
